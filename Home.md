@@ -7,7 +7,7 @@
   - bool handleFileRead()
   - void handleFileList()
 - Internal file handling
-  - void ReadWifiData()
+  - [void ReadWifiData()][rwd]
   - void WriteWifiData()
   - void WriteSerialData()
   - void WriteHomeData()
@@ -42,3 +42,7 @@
 
 ## Void setup
 ## Void loop
+
+
+
+[rwd]: <https://github.com/thedub2001/ESP8266ArduinoIDE_AirSwitch/wiki/void-ReadWifiData%28String-filename%29>
